@@ -1,0 +1,17 @@
+name: First GitHub Action
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello Message
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Print Repository Name
+        run: echo "Repository is ${{ github.repository }}"
